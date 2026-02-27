@@ -1,10 +1,6 @@
 import type { Character } from "../../interfaces/Character";
 
-interface Props {
-    character: Character;
-}
-
-export const CharacterCard = ({ character }: Props) => {
+export const CharacterCard = ({ character }: { character: Character }) => {
     return (
         <div className="group relative glass-panel rounded-xl overflow-hidden aspect-[3/4] hover:-translate-y-2 transition-all">
 

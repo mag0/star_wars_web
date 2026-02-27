@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { factionsData, type Alignment } from "../data/factionsData";
+import { factionsData, type Alignment } from "../data/FactionsData";
 
 export const Factions = () => {
     const [activeSide, setActiveSide] = useState<Alignment | null>(null);
@@ -21,8 +21,8 @@ export const Factions = () => {
                     <div
                         onClick={() => setActiveSide("light")}
                         className={`cursor-pointer p-12 rounded-2xl glass-panel transition-all duration-300 hover:scale-105 ${activeSide === "light"
-                                ? "shadow-[0_0_40px_rgba(0,229,255,0.6)]"
-                                : ""
+                            ? "shadow-[0_0_40px_rgba(0,229,255,0.6)]"
+                            : ""
                             }`}
                     >
                         <h3 className="text-3xl font-bold uppercase text-primary mb-4">
@@ -37,8 +37,8 @@ export const Factions = () => {
                     <div
                         onClick={() => setActiveSide("dark")}
                         className={`cursor-pointer p-12 rounded-2xl glass-panel transition-all duration-300 hover:scale-105 ${activeSide === "dark"
-                                ? "shadow-[0_0_40px_rgba(255,0,0,0.6)]"
-                                : ""
+                            ? "shadow-[0_0_40px_rgba(255,0,0,0.6)]"
+                            : ""
                             }`}
                     >
                         <h3 className="text-3xl font-bold uppercase text-red-500 mb-4">
@@ -56,8 +56,8 @@ export const Factions = () => {
 
                         <h3
                             className={`text-3xl font-bold uppercase mb-6 ${faction.alignment === "light"
-                                    ? "text-primary"
-                                    : "text-red-500"
+                                ? "text-primary"
+                                : "text-red-500"
                                 }`}
                         >
                             {faction.title}

@@ -3,8 +3,10 @@ export interface Character {
     name: string;
     role: string;
     species: string;
+    lightsaber?: string;
+    ship?: string;
     affiliation: string;
     homeworld: string;
-    status: "Alive" | "Deceased" | "Unknown";
+    status: string;
     image: string;
 }
